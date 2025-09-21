@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Interactive JavaScript Webpage</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- my profile -->
+    <section class="my-profile">
+      <h2>My Profile</h2>
+      <p>Name: Alimi Kehinde</p>
+      <p>Age: 25</p>
+      <p>School: Marusoft Academy</p>
+      <p>Is Student: true</p>
+      <button id="show-profile">Show profile</button>
+      <button id="send-profile">Send</button>
+      <button id="change-background">Change Background Color</button>
+      <button id="remove-background">Remove Background Color</button>
+      <button id="multiple-background">Multiple Background Colors</button>
+    </section>
+
+    <!-- my profile -->
+
+    <!-- linking JS to HTML -->
+    <!-- <script src="hello.js"></script> -->
+
+    <script>
+      document
+        .getElementById("show-profile")
+        .addEventListener("click", function () {
+          alert(
+            "Name: Alimi Kehinde\nAge: 25\nSchool: Marusoft Academy\nIs Student: true"
+          );
+        });
+      //  document.getElementById("hide-profile").addEventListener("click", function() {
+      //    alert("Profile hidden");
+      //  });
+
+      document
+        .getElementById("send-profile")
+        .addEventListener("click", function () {
+          alert("Profile button was clicked");
+        });
+      // Change background color
+      document
+        .getElementById("change-background")
+        .addEventListener("click", function () {
+          document.body.style.backgroundColor = "lightblue";
+        });
+      // Remove background color
+      document
+        .getElementById("remove-background")
+        .addEventListener("click", function () {
+          document.body.style.backgroundColor = "";
+        });
+
+      // Change multiple background colors
+      document
+        .getElementById("multiple-background")
+        .addEventListener("click", function () {
+          const bgColors = ["#f4f4f4", "#d1e7dd", "#ffe5b4", "#f8d7da"];
+          let randomBgColor = (Math.random() * bgColors.length);
+          let getIndexNumber = Math.floor(randomBgColor);
+          // console.log(getIndexNumber);
+          document.body.style.backgroundColor = bgColors[getIndexNumber];
+        });
+
+      //   .getElementById("show-profile")
+      //   .addEventListener("click", function () {
+      //     const profile = {
+      //       name: "Alimi Kehinde",
+      //       age: 25,
+      //       school: "Marusoft Academy",
+      //       isStudent: true,
+      //     };
+      //     alert(
+      //       `Name: ${profile.name}\nAge: ${profile.age}\nSchool: ${profile.school}\nIs Student: ${profile.isStudent}`
+      //     );
+      //   });
+    </script>
+  </body>
+</html>
